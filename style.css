@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff; /* fundo branco */
+  padding: 20px;
+}
+
+.card {
+  max-width: 700px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  width: 50px; /* ajuste o tamanho do cérebro aqui */
+  height: 50px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.pill {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  background: #f7d71e; /* amarelo pedido */
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+  text-align: center;
+}
